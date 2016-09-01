@@ -24,15 +24,19 @@ Paso 06: Le damos Terminar, y nos mostrará una ventana que nos pedirá crear un
 
 
 Paso 07: Cuando tengamos el proyecto creado, le damos clic derecho al proyecto nos vamos a la opción “Git” y seleccionamos “Add”.
+
 ![](https://lh3.googleusercontent.com/GYAjf1zYuuEeOelMhk8ftHulQcQrQgMfm6Tk9LTPd0lfPG_yei9G0kNm09H4-ja-M4VX_EcoE07uQQ=w1366-h768-rw-no)
 
 Paso 08: Después de nuevo le damos clic derecho al proyecto, vamos a la opción “Git” y seleccionamos “Commit…”
+
 ![](https://lh3.googleusercontent.com/HA1c09Cj9tGGqRI1KMBQDN7B6g8WMHImdpYLzQ6Ot45h-V2YUco744VE2EipNEOXRED2lQ50gs8qUQ=w202-h220-rw)
 
 Paso 09: Luego nos mostrar una ventana donde tenemos que poner un mensaje en “Commit Message” y le damos Confirmar.
+
 ![](https://lh3.googleusercontent.com/vpHLZ2qEwyzjCoqNw_ynWpvI-sE42CELfeeOQJPPxcu7WCLtwUc7ftPJu8wD4Ig-Cf7XggDGu6vdNg=w231-h220-rw)
 
 Paso 10:  Ahora debemos subir el código, clic derecho al proyecto “Git”, la opción “Remote” y seleccionamos “Push”
+
 ![](https://lh3.googleusercontent.com/gkTFRQfxO1GXP5d9aQC-hJGrEKVySISZevagqpMeKNrykFo7CgR1HT7Iwwr226b4-IbiAgKhFoC0gw=w231-h220-rw)
 
 Paso 11: Saldrá una ventana y seleccionamos la segunda opción, le damos siguiente, en la siguiente ventana seleccionamos “master”, siguiente y terminar.
@@ -56,19 +60,24 @@ Para ellos haremos lo mismo de antes desde el paso 07 hasta el paso 11 (Ojo en e
 
 
 Paso 14:  Luego hacer el “Add”, “Commit” y el “Push”; actualizamos la página y podremos ver que el código se a modificado.
-![](https://lh3.googleusercontent.com/lOmegphf6mcloVC7iVkPqrvgBzcfl5YsTPFyHQ2oRyHrom_r1r34w7E_zeHI_4B8Rpy53XmY6cxE_A=w351-h220-rw)
+
+![](https://lh3.googleusercontent.com/IgIEAZrwVBdfSXNCDbKvpZSZXgnhsJ_L8NgHQvrafMxP1RXbxGG01bjG5kpGjIk23SMc5-CRxojluA=w351-h220-rw)
 
 Paso 15: Para poder editar desde la página el código seleccionamos la opción editar que esta con un símbolo de un lápiz.
-![](https://lh3.googleusercontent.com/7T1-Ug9rY6VK48zK_s6CHbJwnM3w_IaRnWBntmf-LXCS73aCM_Nr2v60wAo91MpXh9Fq9r-zAb0TXg=w573-h211-rw)
+
+![](https://lh3.googleusercontent.com/LA9LLyaTnAuVGJXHH0kR1g6eYnxDARKKlsmTY85gBIy8Kl0RwmBNeGafCAyHJAGhfZ8XaQLNz1mbhg=w573-h211-rw)
 
 Paso 16:  Ejemplo agrega el get() de valor, en la parte de abajo “Commit Change” en descripción escribes “Tercera Modificación”, seleccionamos al botón verde y se guarda el código 
-![](https://lh3.googleusercontent.com/PyTVDAZPDQTA_YJEl4diKQxM1veDsjfM5OIr0G_ZM5nuY3uB1rE_9ntpCyiBSfrkhbrw00LuMbauvw=w416-h215-rw) 
+
+![](https://lh3.googleusercontent.com/n1O4KXVJtfV6dTlQkPei4z8Z2ekhZruUMRnznE5T776rXAz9cIyG1XtREjBrNca-s3yLf3k-YW9hZw=w416-h215-rw)
 
 Paso 17:  Ahora como esta modificado el código en la página GitHub, debemos jalar ese código al netbeans; a lo cual daremos clic derecho al proyecto, “Git”, luego “Remote” y seleccionamos “Pull”; Hacemos lo mismo que el paso 11.
-![](https://lh3.googleusercontent.com/sts_ImupsRAqwHR_y9F_jP3yVJJv_bdYTSM27wYAu4bjnznSHa3QfUkONPpmrz-7U0cXBRzIGfH8BQ=w224-h220-rw)
+
+![](https://lh3.googleusercontent.com/hM1F3AjwTWGxUnGxY0o503g_-OQTFI7cHRQ7-Mdj7mU0H0GUebeU1LOHyL-eNUINDPCay_IWnOdJcw=w224-h220-rw)
  
 Paso 18: Luego se agregará el código al netbeans.
-![](https://lh3.googleusercontent.com/c2hdOkQCvXthH0mDdWnMeUNNN0egN65ffaghYxBi17JEK6N21weY-l6-khgc-64SFq0L4CbIENDNPQ=w210-h220-rw) 
+
+![](https://lh3.googleusercontent.com/IOBGNT77MTIySxOjigWfhMh_dWSHHjfnZ7z6FQteyxuQr8ACSHctYGftQoJJe2wvaErz-KbqUkZ4QQ=w210-h220-rw)
 
 Para que otras personas puedan abrir el proyecto debes agregarlos al repositorio
 
