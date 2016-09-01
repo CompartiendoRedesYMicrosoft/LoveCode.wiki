@@ -1,24 +1,30 @@
 Welcome to the LoveCode wiki!
 
 Paso 01: Ingresan a su cuenta GitHub, seleccionamos la el simbolo “+” y elegimos la opcion New Repository (Nuevo Repositorio).
+![](https://lh3.googleusercontent.com/6VAupcjSf6qbYbQxS7YvYVs0nyfop--sje1344dA89QRe-dPDEqiYogCjQF9ymQpIcwD42F926Go=w1366-h768-rw-no)
 
+Paso 02:  Luego mostrara unos datos que se tienen que llenar, Repository Name (Nombre de Repositorio) por ejemplo “DemostracionRepositorio”; agregar una descripción y damos clic en el botón “Create Repositorio”.
+![](https://lh3.googleusercontent.com/IYsU2wQfYCfR_BY1c6942juXXOp10KcrQVaSZapqDwQagRnpYcM4OtcjOba9lFKUJwqGH8SaRZ8W=w1366-h768-rw-no)
 
-Paso 02:  Les mostrara unos datos que se tienes que llenar, Repository Name (Nombre de Repositorio) por ejemplo “DemostracionRepositorio”; agregar una descripción y damos clic en el botón “Create Repositorio”.
-
-
-Pase 03:  Ya está créate el repositorio con el nombre de usuario, el nombre del repositorio y en “Quick setup” nos da un link HTTPS que se deberá usar en netbeans.
-
+Pase 03:  Ya está creada el repositorio con el nombre de usuario, el nombre del repositorio y en “Quick setup” nos da un link HTTPS que se deberá usar en netbeans.
+![](https://lh3.googleusercontent.com/D0VseDME9lr1s0OcqSRl5DK5lJBsGkiIlWSixSchfV95LT1W1j_47_orWO7HYreEr7QHf3e6h5IRfQ=w358-h220-rw)
 
 Paso 04: Abrimos el NetBeans seleccionamos “Team” luego “Git” y la opción “Clone” esto es para clonar el proyecto.
+![](https://lh3.googleusercontent.com/9E6KIq2PteoODnh7EzMTG5pwJ2WkwjQhd96-dxk8hpN8IVA65m9yYAiAoBOLzX-DkefsFJ7Mk3M85w=w391-h220-rw)
 
 Paso 05: Luego les mostrará una ventana y en “Repositorio y URL” se pondrá el link HTTPS que se les dio al crear el repositorio “Paso 03”, al copiar el link se mostrara los casilleros donde deberán ingresar su usuario y contraseña de GitHub. Pueden modificar la dirección de abajo donde se guardará el proyecto. Le dan “Siguiente”.
 
+![](https://lh3.googleusercontent.com/00dF0JFCrFixHtjMOa_4A90UboPKHxf26FG72bUUZqB4NqpEMJEwZhzZmHuRtgoyOnEvSIWuOzubEQ=w295-h220-rw)
 
 Paso 06: Le damos Terminar, y nos mostrará una ventana que nos pedirá crear un proyecto.  Seleccionamos “Java Application”, Seleccionamos siguiente y le pondremos un nombre al proyecto y le damos terminar.
 
+![](https://lh3.googleusercontent.com/jHs_hK_NoTkbYC17Gynz4K6hLjMJGh9DlD0GeenyqJMjNw4jPiuPEv1XMY4nN9Quwkxgjoj4bhwQkA=w333-h220-rw)
+
+![](https://lh3.googleusercontent.com/7_jrkC_rtGfVhZNbv_YNhUjt8d2s7uNZQBctxVd1T0PF4kgpevQUjyd7_d0SAPn5qPsPTagDuYaMrg=w401-h179-rw)
+
 
 Paso 07: Cuando tengamos el proyecto creado, le damos clic derecho al proyecto nos vamos a la opción “Git” y seleccionamos “Add”.
-
+![](https://lh3.googleusercontent.com/clhMwme-qTI-d9L_PSqQ4xMGyw07E9yihe2VMFHxfa2B8BTuglOP0KJX-0me76pVUa1iBcoYi-iL4Q=w391-h220-rw)
 Paso 08: Después de nuevo le damos clic derecho al proyecto, vamos a la opción “Git” y seleccionamos “Commit…”
 
 Paso 09: Luego nos mostrar una ventana donde tenemos que poner un mensaje en “Commit Message” y le damos Confirmar.
