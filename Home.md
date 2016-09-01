@@ -1,15 +1,19 @@
 Welcome to the LoveCode wiki!
 
 Paso 01: Ingresan a su cuenta GitHub, seleccionamos la el simbolo “+” y elegimos la opcion New Repository (Nuevo Repositorio).
+
 ![](https://lh3.googleusercontent.com/6VAupcjSf6qbYbQxS7YvYVs0nyfop--sje1344dA89QRe-dPDEqiYogCjQF9ymQpIcwD42F926Go=w1366-h768-rw-no)
 
 Paso 02:  Luego mostrara unos datos que se tienen que llenar, Repository Name (Nombre de Repositorio) por ejemplo “DemostracionRepositorio”; agregar una descripción y damos clic en el botón “Create Repositorio”.
+
 ![](https://lh3.googleusercontent.com/IYsU2wQfYCfR_BY1c6942juXXOp10KcrQVaSZapqDwQagRnpYcM4OtcjOba9lFKUJwqGH8SaRZ8W=w1366-h768-rw-no)
 
 Pase 03:  Ya está creada el repositorio con el nombre de usuario, el nombre del repositorio y en “Quick setup” nos da un link HTTPS que se deberá usar en netbeans.
+
 ![](https://lh3.googleusercontent.com/D0VseDME9lr1s0OcqSRl5DK5lJBsGkiIlWSixSchfV95LT1W1j_47_orWO7HYreEr7QHf3e6h5IRfQ=w358-h220-rw)
 
 Paso 04: Abrimos el NetBeans seleccionamos “Team” luego “Git” y la opción “Clone” esto es para clonar el proyecto.
+
 ![](https://lh3.googleusercontent.com/-4VNF11eTa1F_jZxrmhmeQ7Ve1I2idq15T8gGSl1iRvXXMD5YylmCLqIs_b9x9ZzQBEq6NkCDkS6qQ=w449-h201-rw)
 
 Paso 05: Luego les mostrará una ventana y en “Repositorio y URL” se pondrá el link HTTPS que se les dio al crear el repositorio “Paso 03”, al copiar el link se mostrara los casilleros donde deberán ingresar su usuario y contraseña de GitHub. Pueden modificar la dirección de abajo donde se guardará el proyecto. Le dan “Siguiente”.
